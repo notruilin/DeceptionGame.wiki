@@ -12,6 +12,7 @@ Before each turn, you need to create an Actions class which includes all actions
 |[GetDepositPos](https://github.com/notruilin/DeceptionGame/wiki/Actions.GetDepositPos)|Returns a list of positions that have been added deposit commands in this actions|
 
 # GameManager
+GameManager holds the states of the game, includes generators, anchors, deposit records and block records.
 ### Variables
 |     |     |
 |-----|-----|
@@ -20,6 +21,19 @@ Before each turn, you need to create an Actions class which includes all actions
 |[anchorPositions](https://github.com/notruilin/DeceptionGame/wiki/GameManager.anchorPositions)|The positions of the centre of anchors|
 |[deposited](https://github.com/notruilin/DeceptionGame/wiki/GameManager.deposited)|The deposit status of each grid|
 |[blocked](https://github.com/notruilin/DeceptionGame/wiki/GameManager.blocked)|The block status of each grid|
+
+# GeneratorManager
+Every generator corresponds to a GeneratorManager which controls pickups' generation.
+### Variables
+|     |     |
+|-----|-----|
+|[regenerateDelay](https://github.com/notruilin/DeceptionGame/wiki/GeneratorManager.regenerateDelay)|The delay before regenerating a pickup after collecting|
+### Public Functions
+|     |     |
+|-----|-----|
+|[GetPickupsInGn](https://github.com/notruilin/DeceptionGame/wiki/GeneratorManager.GetPickupsInGn)|Returns a list of GameObjects of all pickups in the generator|
+|[GetRedPickupsNumber](https://github.com/notruilin/DeceptionGame/wiki/GeneratorManager.GetRedPickupsNumber)|Returns the number of red pickups in the generator|
+|[GetPickupsInGnColor](https://github.com/notruilin/DeceptionGame/wiki/GeneratorManager.GetPickupsInGnColor)|Returns the color of the pickup at the given position|
 
 # Methods
 Contains several general methods and algorithms that may help you develop your agent.
@@ -44,7 +58,6 @@ Contains several general methods and algorithms that may help you develop your a
 |RandomAnchor|Returns a random Anchor except positions in the given list|
 |PickupsPosInGn|Returns num pickups' positions in the given generator|
 |FindPathInGrid|Returns a BFS path from start to end according to the board|
-
 
 
 
