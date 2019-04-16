@@ -15,9 +15,9 @@ Before each turn, you need to create an Actions class which includes all actions
 ### Variables
 |     |     |
 |-----|-----|
-|generators|The GameObjects of all generators|
-|parkingPos|The parking position of all generators, shuttle needs to move to the parking position before collect|
-|anchorPositions|The positions of the centre of every anchors|
+|[generators](https://github.com/notruilin/DeceptionGame/wiki/GameManager.generators)|The GameObjects of all generators|
+|[parkingPos](https://github.com/notruilin/DeceptionGame/wiki/GameManager.parkingPos)|The parking position of all generators, shuttle needs to move to the parking position before collect|
+|[anchorPositions](https://github.com/notruilin/DeceptionGame/wiki/GameManager.anchorPositions)|The positions of the centre of anchors|
 |deposited|The deposit status of each grid|
 |blocked|The block status of each grid|
 
@@ -44,7 +44,6 @@ Contains several general methods and algorithms that may help you develop your a
 |RandomAnchor|Returns a random Anchor except positions in the given list|
 |PickupsPosInGn|Returns num pickups' positions in the given generator|
 |FindPathInGrid|Returns a BFS path from start to end according to the board|
-
 
 
 
