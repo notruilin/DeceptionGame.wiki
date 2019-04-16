@@ -10,3 +10,39 @@ Before each turn, you need to create an Actions class which includes all actions
 |[MoveTo](https://github.com/notruilin/DeceptionGame/wiki/Actions.MoveTo)|Moves to position|
 |[DepositAt](https://github.com/notruilin/DeceptionGame/wiki/Actions.DepositAt)|Deposits a color counter at position, sets delay optionally|
 |[GetDepositPos](https://github.com/notruilin/DeceptionGame/wiki/Actions.GetDepositPos)|Returns a list of positions that have been added deposit commands in this actions|
+
+# Methods
+Contains several general methods and algorithms that may help you develop your agent.
+
+### Public Functions
+
+|     |     |
+|-----|-----|
+|RandomPosition|Returns a random position from the list|
+|IsOnAnAnchor|Checks if the position is on an anchor|
+|IsOnBoard|Checks if the position is valid on the board|
+|IsEmptyGrid|Checks if the position is empty grid|
+|IsAdjGrid|Checks if two positions are adjacent|
+|FindGenerator|Returns the generator ID which the parking position belongs|
+|OnPickup|Returns the generator ID if the position has a pickup|
+|OnCounter|Returns the counter's color at position|
+|TileExist|Checks if the position hasn't been blocked|
+|FindEmptyNeighbor|Returns some empty grids around the given list of positions|
+|PickupColorInPos|Returns how many red, yellow and blue counters can be picked up if collect according to the given list|
+|MostRedGenerator|Returns the generator which has the most number of red pickups|
+|SearchClosestAnchor|Returns the Anchor with the shortest linear distance except positions in the given list|
+|RandomAnchor|Returns a random Anchor except positions in the given list|
+|PickupsPosInGn|Returns num pickups' positions in the given generator|
+|FindPathInGrid|Returns a BFS path from start to end according to the board|
+
+
+
+
+
+
+
+
+
+
+
+
