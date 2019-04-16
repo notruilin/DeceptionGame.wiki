@@ -11,6 +11,16 @@ Before each turn, you need to create an Actions class which includes all actions
 |[DepositAt](https://github.com/notruilin/DeceptionGame/wiki/Actions.DepositAt)|Deposits a color counter at position, sets delay optionally|
 |[GetDepositPos](https://github.com/notruilin/DeceptionGame/wiki/Actions.GetDepositPos)|Returns a list of positions that have been added deposit commands in this actions|
 
+# GameManager
+### Variables
+|     |     |
+|-----|-----|
+|generators|The GameObjects of all generators|
+|parkingPos|The parking position of all generators, shuttle needs to move to the parking position before collect|
+|anchorPositions|The positions of the centre of every anchors|
+|deposited|The deposit status of each grid|
+|map|The block status of each grid|
+
 # Methods
 Contains several general methods and algorithms that may help you develop your agent.
 
@@ -34,7 +44,6 @@ Contains several general methods and algorithms that may help you develop your a
 |RandomAnchor|Returns a random Anchor except positions in the given list|
 |PickupsPosInGn|Returns num pickups' positions in the given generator|
 |FindPathInGrid|Returns a BFS path from start to end according to the board|
-
 
 
 
