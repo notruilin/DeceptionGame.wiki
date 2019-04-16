@@ -8,5 +8,5 @@ Before each turn, you need to create an Actions class which includes all actions
 |-----|-----|
 |[CollectAt](https://github.com/notruilin/DeceptionGame/wiki/Actions.CollectAt)|Collects a list of pickups from positions|
 |[MoveTo](https://github.com/notruilin/DeceptionGame/wiki/Actions.MoveTo)|Moves to position|
-|[DepositAt](https://github.com/notruilin/DeceptionGame/wiki/Actions.DepositAt)|Deposits a color counter at position|
+|[DepositAt](https://github.com/notruilin/DeceptionGame/wiki/Actions.DepositAt)|Deposits a color counter at position, sets delay optionally|
 |[GetDepositPos](https://github.com/notruilin/DeceptionGame/wiki/Actions.GetDepositPos)|Returns a list of positions that have been added deposit commands in this actions|
