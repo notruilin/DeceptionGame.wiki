@@ -19,7 +19,7 @@ Before each turn, you need to create an Actions class which includes all actions
 |parkingPos|The parking position of all generators, shuttle needs to move to the parking position before collect|
 |anchorPositions|The positions of the centre of every anchors|
 |deposited|The deposit status of each grid|
-|map|The block status of each grid|
+|blocked|The block status of each grid|
 
 # Methods
 Contains several general methods and algorithms that may help you develop your agent.
