@@ -2,7 +2,7 @@ This documentation contains details of the scripting API that the game provides 
 
 # Actions
 Before each turn, you need to create an Actions class which includes all actions the shuttle will take sequentially in this turn.
-##  Public Functions
+### Public Functions
 
 |     |     |
 |-----|-----|
