@@ -3,7 +3,7 @@ public void CollectAt(List<Vector3> positions);
 ### Parameters
 |     |     |
 |-----|-----|
-|**positions**|The list of pickups' positions that need to be collected|
+|**positions**|The list of pickups' positions that needs to be collected|
 
 ### Description 
 Collects a list of pickups from positions.
