@@ -51,9 +51,13 @@ AIBehavior includes AI's properties such as information about carrying counters.
 ### Variables
 |     |     |
 |-----|-----|
-|[carry](https://github.com/notruilin/DeceptionGame/wiki/AIBehavior.carry)|The number of each counter|
-|[bagCounterColor](https://github.com/notruilin/DeceptionGame/wiki/AIBehavior.bagCounterColor)|The color of each counter in the shuttle's bag|
 |[turnOverDelay](https://github.com/notruilin/DeceptionGame/wiki/AIBehavior.turnOverDelay)|Turns over the counters how many seconds when the shuttle collides with them|
+
+### Public Functions
+|     |     |
+|-----|-----|
+|[GetCarryColor](https://github.com/notruilin/DeceptionGame/wiki/AIBehavior.GetCarryColor)|Returns the number of each counter|
+|[GetBagCounterColor](https://github.com/notruilin/DeceptionGame/wiki/AIBehavior.GetBagCounterColor)|Returns the color of each counter in the shuttle's bag|
 
 # Methods
 Contains several general methods and algorithms that may help you develop your agent.
@@ -77,7 +81,6 @@ Contains several general methods and algorithms that may help you develop your a
 |RandomAnchor|Returns a random Anchor except positions in the given list|
 |PickupsPosInGn|Returns num pickups' positions in the given generator|
 |FindPathInGrid|Returns a BFS path from start to end according to the board|
-
 
 
 
