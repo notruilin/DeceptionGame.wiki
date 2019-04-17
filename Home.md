@@ -11,4 +11,20 @@ In each turn, AI Player tries to make a connected chain between two targets whil
 This documentation contains details of the scripting API that the game provides to support your AI agent development.
 
 ## Screenshot
-<img src="https://github.com/notruilin/DeceptionGame/blob/master/DeceptionGame/ScreenShots/Main%20Menu.jpg)" width="50">
+Main Menu
+
+<img src="https://github.com/notruilin/DeceptionGame/blob/master/DeceptionGame/ScreenShots/Main%20Menu.jpg" width="500">
+
+Game
+
+<img src="https://github.com/notruilin/DeceptionGame/blob/master/DeceptionGame/ScreenShots/game.jpg" width="500">
+
+Options Menu
+
+<img src="https://github.com/notruilin/DeceptionGame/blob/master/DeceptionGame/ScreenShots/option.jpg" width="500">
+
+Help
+
+<img src="https://github.com/notruilin/DeceptionGame/blob/master/DeceptionGame/ScreenShots/help.jpg" width="500">
+
+
