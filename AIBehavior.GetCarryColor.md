@@ -9,8 +9,8 @@ public class AIAgent : MonoBehaviour
 {
     public Actions MakeDecision()
     {
-        int[] LastCarry = new int[3];
-        LastCarry = GetComponent<AIBehavior>().GetCarryColor();
+        int[] lastCarry = new int[3];
+        lastCarry = GetComponent<AIBehavior>().GetCarryColor();
     }
 }
 ```
