@@ -38,9 +38,25 @@ Every generator corresponds to a GeneratorManager which controls pickups' genera
 |[GetRedPickupsNumber](https://github.com/notruilin/DeceptionGame/wiki/GeneratorManager.GetRedPickupsNumber)|Returns the number of red pickups in the generator|
 |[GetPickupsInGnColor](https://github.com/notruilin/DeceptionGame/wiki/GeneratorManager.GetPickupsInGnColor)|Returns the color of the pickup at the given position|
 
+# AIAgent
+Every shuttle instance attaches an AIAgent and an AIBehaviour. AIAgent is where you define your own agent.
+### Public Functions
+|     |     |
+|-----|-----|
+|[Awake](https://github.com/notruilin/DeceptionGame/wiki/AIAgent.Awake)|Called when the script instance is being loaded|
+|[MakeDecision](https://github.com/notruilin/DeceptionGame/wiki/AIAgent.MakeDecision)|Called before each AI's turn|
+
+# AIBehavior
+AIBehavior includes AI's properties such as information about carrying counters.
+### Variables
+|     |     |
+|-----|-----|
+|[carry](https://github.com/notruilin/DeceptionGame/wiki/AIBehavior.carry)|The number of each counter|
+|[bagCounterColor](https://github.com/notruilin/DeceptionGame/wiki/AIBehavior.bagCounterColor)|The color of each counter in the shuttle's bag|
+|[turnOverDelay](https://github.com/notruilin/DeceptionGame/wiki/AIBehavior.turnOverDelay)|Turns over the counters how many seconds when the shuttle collides with them|
+
 # Methods
 Contains several general methods and algorithms that may help you develop your agent.
-
 ### Public Functions
 
 |     |     |
@@ -61,7 +77,6 @@ Contains several general methods and algorithms that may help you develop your a
 |RandomAnchor|Returns a random Anchor except positions in the given list|
 |PickupsPosInGn|Returns num pickups' positions in the given generator|
 |FindPathInGrid|Returns a BFS path from start to end according to the board|
-
 
 
 
