@@ -10,7 +10,6 @@ Before each turn, you need to create an Actions class which includes all actions
 |[MoveTo](https://github.com/notruilin/DeceptionGame/wiki/Actions.MoveTo)|Moves to position|
 |[DepositAt](https://github.com/notruilin/DeceptionGame/wiki/Actions.DepositAt)|Deposits a color counter at position, sets delay optionally|
 |[GetDepositPos](https://github.com/notruilin/DeceptionGame/wiki/Actions.GetDepositPos)|Returns a list of positions that have been added deposit commands in this actions|
-|[GetDepositPos](https://github.com/notruilin/DeceptionGame/wiki/Actions.GetDepositPos)|Returns a list of positions that have been added deposit commands in this actions|
 |[TurnOverCounterInBagByIndex](https://github.com/notruilin/DeceptionGame/wiki/Actions.TurnOverCounterInBagByIndex)|Turns over the counter with the given index for the given seconds|
 |[CollectFromBoard](https://github.com/notruilin/DeceptionGame/wiki/Actions.CollectFromBoard)|Collects a counter from the board|
 
