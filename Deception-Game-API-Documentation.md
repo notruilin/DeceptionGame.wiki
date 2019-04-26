@@ -45,7 +45,7 @@ Every shuttle instance attaches an AIAgent and an AIBehaviour. AIAgent is where 
 ### Public Functions
 |     |     |
 |-----|-----|
-|[Awake](https://github.com/notruilin/DeceptionGame/wiki/AIAgent.Awake)|Called when the script instance is being loaded|
+|[Start](https://github.com/notruilin/DeceptionGame/wiki/AIAgent.Start)|Called on the frame when a script is enabled|
 |[MakeDecision](https://github.com/notruilin/DeceptionGame/wiki/AIAgent.MakeDecision)|Called before each AI's turn|
 
 # AIBehavior
@@ -83,7 +83,6 @@ Contains several general methods and algorithms that may help you develop your a
 |RandomAnchor|Returns a random Anchor except positions in the given list|
 |PickupsPosInGn|Returns num pickups' positions in the given generator|
 |FindPathInGrid|Returns a BFS path from start to end according to the board|
-
 
 
 
