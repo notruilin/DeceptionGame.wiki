@@ -1,5 +1,25 @@
 This documentation contains details of the scripting API that the game provides to support your AI agent development. 
 
+# GameParameters
+GameParameters control the parameters of the game, includes the size of the board, the number of the shuttles, the minimal distance between two anchors, the number of counters in each generator and so on. If you make selections in the "Options" menu, it will cover the values in GameParameters.
+### Variables
+|     |     |
+|-----|-----|
+|[shuttleNum](https://github.com/notruilin/DeceptionGame/wiki/GameManager.generators)|The number of the shuttles|
+|[gridSize](https://github.com/notruilin/DeceptionGame/wiki/GameManager.parkingPos)|The size of the board|
+|[minAnchorDis](https://github.com/notruilin/DeceptionGame/wiki/GameManager.parkingPos)|The minimal distance between two anchors|
+|[counterNumInGenerator](https://github.com/notruilin/DeceptionGame/wiki/GameManager.parkingPos)|The number of counters in each generator|
+|[carryLimit](https://github.com/notruilin/DeceptionGame/wiki/GameManager.parkingPos)|The number of counters each shuttle can carry|
+|[anchorCount](https://github.com/notruilin/DeceptionGame/wiki/GameManager.parkingPos)|The number of anchors|
+|[randomAnchor](https://github.com/notruilin/DeceptionGame/wiki/GameManager.parkingPos)|The positions of the anchors are default or random|
+
+### Functions
+|     |     |
+|-----|-----|
+|[SetCustomAnchorPos](https://github.com/notruilin/DeceptionGame/wiki/GeneratorManager.GetPickupsInGn)|Edits this function to set customized anchor positions|
+|[InitializeColorProportion](https://github.com/notruilin/DeceptionGame/wiki/GeneratorManager.GetRedPickupsNumber)|Edits this function to initialize the proportions of each colored counter in the generators|
+|[SetColorProportion](https://github.com/notruilin/DeceptionGame/wiki/GeneratorManager.GetRedPickupsNumber)|Sets the proportions of each colored counter in the generators during the game|
+
 # Actions
 Before each turn, you need to create an Actions class which includes all actions the shuttle will take sequentially in this turn.
 ### Public Functions
@@ -83,6 +103,5 @@ Contains several general methods and algorithms that may help you develop your a
 |RandomAnchor|Returns a random Anchor except positions in the given list|
 |PickupsPosInGn|Returns num pickups' positions in the given generator|
 |FindPathInGrid|Returns a BFS path from start to end according to the board|
-
 
 
