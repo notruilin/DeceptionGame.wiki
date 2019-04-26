@@ -9,9 +9,12 @@ Before each turn, you need to create an Actions class which includes all actions
 |[CollectAt](https://github.com/notruilin/DeceptionGame/wiki/Actions.CollectAt)|Collects a list of pickups from positions|
 |[MoveTo](https://github.com/notruilin/DeceptionGame/wiki/Actions.MoveTo)|Moves to position or positions|
 |[DepositAt](https://github.com/notruilin/DeceptionGame/wiki/Actions.DepositAt)|Deposits a specified colored counter at the position, sets delay optionally|
+|[DepositIndexAt](https://github.com/notruilin/DeceptionGame/wiki/Actions.DepositIndexAt)|Deposits a specified indexed counter at the position, sets delay optionally|
 |[GetDepositPos](https://github.com/notruilin/DeceptionGame/wiki/Actions.GetDepositPos)|Returns a list of positions that have been added deposit commands in this actions|
 |[TurnOverCounterInBagByIndex](https://github.com/notruilin/DeceptionGame/wiki/Actions.TurnOverCounterInBagByIndex)|Turns over the counter with the given index for the given seconds|
 |[CollectFromBoard](https://github.com/notruilin/DeceptionGame/wiki/Actions.CollectFromBoard)|Collects a counter from the board|
+|[GetPickupColor](https://github.com/notruilin/DeceptionGame/wiki/Actions.GetPickupColor)|Returns how many red, yellow and blue counters are carried according to the Actions|
+|[GetPickupColorBagPos](https://github.com/notruilin/DeceptionGame/wiki/Actions.GetPickupColorBagPos)|Returns the color of counter on each bag position|
 
 # GameManager
 GameManager holds the states of the game, includes generators, anchors, deposit records and block records.
@@ -80,7 +83,6 @@ Contains several general methods and algorithms that may help you develop your a
 |RandomAnchor|Returns a random Anchor except positions in the given list|
 |PickupsPosInGn|Returns num pickups' positions in the given generator|
 |FindPathInGrid|Returns a BFS path from start to end according to the board|
-
 
 
 
