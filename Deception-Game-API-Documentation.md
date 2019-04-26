@@ -5,19 +5,19 @@ GameParameters control the parameters of the game, includes the size of the boar
 ### Variables
 |     |     |
 |-----|-----|
-|[shuttleNum](https://github.com/notruilin/DeceptionGame/wiki/GameManager.generators)|The number of the shuttles|
-|[gridSize](https://github.com/notruilin/DeceptionGame/wiki/GameManager.parkingPos)|The size of the board|
-|[minAnchorDis](https://github.com/notruilin/DeceptionGame/wiki/GameManager.parkingPos)|The minimal distance between two anchors|
-|[counterNumInGenerator](https://github.com/notruilin/DeceptionGame/wiki/GameManager.parkingPos)|The number of counters in each generator|
-|[carryLimit](https://github.com/notruilin/DeceptionGame/wiki/GameManager.parkingPos)|The number of counters each shuttle can carry|
-|[anchorCount](https://github.com/notruilin/DeceptionGame/wiki/GameManager.parkingPos)|The number of anchors|
-|[randomAnchor](https://github.com/notruilin/DeceptionGame/wiki/GameManager.parkingPos)|The positions of the anchors are default or random|
+|[shuttleNum](https://github.com/notruilin/DeceptionGame/wiki/GameParameters.shuttleNum)|The number of the shuttles|
+|[gridSize](https://github.com/notruilin/DeceptionGame/wiki/GameParameters.gridSize)|The default size of the board|
+|[minAnchorDis](https://github.com/notruilin/DeceptionGame/wiki/GameParameters.minAnchorDis)|The minimal distance between two anchors|
+|[counterNumInGenerator](https://github.com/notruilin/DeceptionGame/wiki/GameParameters.counterNumInGenerator)|The number of counters in each generator|
+|[carryLimit](https://github.com/notruilin/DeceptionGame/wiki/GameParameters.carryLimit)|The number of counters each shuttle can carry|
+|[anchorCount](https://github.com/notruilin/DeceptionGame/wiki/GameParameters.anchorCount)|The number of anchors|
+|[randomAnchor](https://github.com/notruilin/DeceptionGame/wiki/GameParameters.randomAnchor)|The positions of the anchors are random or default|
 
 ### Functions
 |     |     |
 |-----|-----|
-|[SetCustomAnchorPos](https://github.com/notruilin/DeceptionGame/wiki/GeneratorManager.GetPickupsInGn)|Edits this function to set customized anchor positions|
-|[InitializeColorProportion](https://github.com/notruilin/DeceptionGame/wiki/GeneratorManager.GetRedPickupsNumber)|Edits this function to initialize the proportions of each colored counter in the generators|
+|[SetCustomAnchorPos](https://github.com/notruilin/DeceptionGame/wiki/GeneratorManager.GetPickupsInGn)|Edit this function to set customized anchor positions|
+|[InitializeColorProportion](https://github.com/notruilin/DeceptionGame/wiki/GeneratorManager.GetRedPickupsNumber)|Edit this function to initialize the proportions of each colored counter in the generators|
 |[SetColorProportion](https://github.com/notruilin/DeceptionGame/wiki/GeneratorManager.GetRedPickupsNumber)|Sets the proportions of each colored counter in the generators during the game|
 
 # Actions
@@ -103,5 +103,4 @@ Contains several general methods and algorithms that may help you develop your a
 |RandomAnchor|Returns a random Anchor except positions in the given list|
 |PickupsPosInGn|Returns num pickups' positions in the given generator|
 |FindPathInGrid|Returns a BFS path from start to end according to the board|
-
 
