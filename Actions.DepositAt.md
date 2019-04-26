@@ -7,7 +7,7 @@ public void DepositAt(Vector3 pos, int color);
 |**color**|The counter's color|
 
 ### Description 
-Deposits a color counter at pos.
+Deposits a specified colored counter at pos.
 A shuttle should move to pos before depositing.
 
 ------------------
@@ -22,5 +22,5 @@ public void DepositAt(Vector3 pos, int color, float delay);
 |**delay**|The delay before deposit|
 
 ### Description 
-Waits delay seconds then deposits a color counter at pos.
+Waits delay seconds then deposits a specified colored counter at pos.
 A shuttle should move to pos before depositing.
