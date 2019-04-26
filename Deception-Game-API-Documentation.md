@@ -78,8 +78,8 @@ GameParameters control the parameters of the game, includes the size of the boar
 |     |     |
 |-----|-----|
 |[SetCustomAnchorPos](https://github.com/notruilin/DeceptionGame/wiki/GameParameters.SetCustomAnchorPos)|Edit this function to set customized anchor positions|
-|[InitializeColorProportion](https://github.com/notruilin/DeceptionGame/wiki/GeneratorManager.GetRedPickupsNumber)|Edit this function to initialize the proportions of each colored counter in the generators|
-|[SetColorProportion](https://github.com/notruilin/DeceptionGame/wiki/GeneratorManager.GetRedPickupsNumber)|Sets the proportions of each colored counter in the generators during the game|
+|[InitializeColorProportion](https://github.com/notruilin/DeceptionGame/wiki/GameParameters.InitializeColorProportion)|Edit this function to initialize the proportions of each colored counter in the generators|
+|[SetColorProportion](https://github.com/notruilin/DeceptionGame/wiki/GameParameters.SetColorProportion)|Sets the proportions of each colored counter in the generators during the game|
 
 # Methods
 Contains several general methods and algorithms that may help you develop your agent.
