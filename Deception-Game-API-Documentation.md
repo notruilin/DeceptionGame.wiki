@@ -87,19 +87,20 @@ Contains several general methods and algorithms that may help you develop your a
 
 |     |     |
 |-----|-----|
-|RandomPosition|Returns a random position from the list|
-|IsOnAnAnchor|Checks if the position is on an anchor|
-|IsOnBoard|Checks if the position is valid on the board|
-|IsEmptyGrid|Checks if the position is empty grid|
-|IsAdjGrid|Checks if two positions are adjacent|
-|FindGenerator|Returns the generator ID which the parking position belongs|
-|OnPickup|Returns the generator ID if the position has a pickup|
-|OnCounter|Returns the counter's color at position|
-|TileExist|Checks if the position hasn't been blocked|
-|FindEmptyNeighbor|Returns some empty grids around the given list of positions|
-|PickupColorInPos|Returns how many red, yellow and blue counters can be picked up if collect according to the given list|
-|MostRedGenerator|Returns the generator which has the most number of red pickups|
-|SearchClosestAnchor|Returns the Anchor with the shortest linear distance except positions in the given list|
-|RandomAnchor|Returns a random Anchor except positions in the given list|
-|PickupsPosInGn|Returns num pickups' positions in the given generator|
-|FindPathInGrid|Returns a BFS path from start to end according to the board|
+|[RandomPosition](https://github.com/notruilin/DeceptionGame/wiki/Methods.RandomPosition)|Returns a random position from the list|
+|[IsOnAnAnchor](https://github.com/notruilin/DeceptionGame/wiki/Methods.IsOnAnAnchor)|Checks if the position is on an anchor|
+|[IsOnBoard](https://github.com/notruilin/DeceptionGame/wiki/Methods.IsOnBoard)|Checks if the position is valid on the board|
+|[IsEmptyGrid](https://github.com/notruilin/DeceptionGame/wiki/Methods.IsEmptyGrid)|Checks if the position is empty grid|
+|[IsAdjGrid](https://github.com/notruilin/DeceptionGame/wiki/Methods.IsAdjGrid)|Checks if two positions are adjacent|
+|[FindGenerator](https://github.com/notruilin/DeceptionGame/wiki/Methods.FindGenerator)|Returns the generator ID which the parking position belongs|
+|[OnPickup](https://github.com/notruilin/DeceptionGame/wiki/Methods.OnPickup)|Returns the generator ID if the position has a pickup|
+|[OnCounter](https://github.com/notruilin/DeceptionGame/wiki/Methods.OnCounter)|Returns the counter's color at position|
+|[TileExist](https://github.com/notruilin/DeceptionGame/wiki/Methods.TileExist)|Checks if the position hasn't been blocked|
+|[FindEmptyNeighbor](https://github.com/notruilin/DeceptionGame/wiki/Methods.FindEmptyNeighbor)|Returns some empty grids around the given list of positions|
+|[PickupColorInPos](https://github.com/notruilin/DeceptionGame/wiki/Methods.PickupColorInPos)|Returns how many red, yellow and blue counters can be picked up if collect according to the given list|
+|[MostRedGenerator](https://github.com/notruilin/DeceptionGame/wiki/Methods.MostRedGenerator)|Returns the generator ID which has the most number of red pickups|
+|[SearchClosestAnchor](https://github.com/notruilin/DeceptionGame/wiki/Methods.SearchClosestAnchor)|Returns the Anchor with the shortest linear distance except positions in the given list|
+|[RandomAnchor](https://github.com/notruilin/DeceptionGame/wiki/Methods.RandomAnchor)|Returns a random Anchor except positions in the given list|
+|[TransAnchorPositionInGrid](https://github.com/notruilin/DeceptionGame/wiki/Methods.TransAnchorPositionInGrid)|Returns a valid grid position according to the given anchor's center|
+|[PickupsPosInGn](https://github.com/notruilin/DeceptionGame/wiki/Methods.PickupsPosInGn)|Returns num pickups' positions in the given generator|
+|[FindPathInGrid](https://github.com/notruilin/DeceptionGame/wiki/Methods.FindPathInGrid)|Returns a BFS path from start to end according to the board|
