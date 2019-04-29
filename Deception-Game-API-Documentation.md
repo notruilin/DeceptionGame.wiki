@@ -104,4 +104,4 @@ Contains several general methods and algorithms that may help you develop your a
 |[TransAnchorPositionInGrid](https://github.com/notruilin/DeceptionGame/wiki/Methods.TransAnchorPositionInGrid)|Returns a valid grid position according to the given anchor's center|
 |[PickupsPosInGn](https://github.com/notruilin/DeceptionGame/wiki/Methods.PickupsPosInGn)|Returns num pickups' positions in the given generator|
 |[FindPathInGrid](https://github.com/notruilin/DeceptionGame/wiki/Methods.FindPathInGrid)|Returns a BFS path from start to end according to the board|
-|[RemoveDepositedAndAnchor](https://github.com/notruilin/DeceptionGame/wiki/Methods.FindPathInGrid)|Returns a list of positions that removed all deposited grids and anchors|
+|[RemoveDepositedAndAnchor](https://github.com/notruilin/DeceptionGame/wiki/Methods.RemoveDepositedAndAnchor)|Removes all deposited grids and anchors in the given list|
