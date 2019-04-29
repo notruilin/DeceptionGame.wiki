@@ -6,7 +6,7 @@ Before each turn, you need to create an Actions class which includes all actions
 
 |     |     |
 |-----|-----|
-|[CollectAt](https://github.com/notruilin/DeceptionGame/wiki/Actions.CollectAt)|Collects a list of pickups from positions|
+|[CollectAt](https://github.com/notruilin/DeceptionGame/wiki/Actions.CollectAt)|Collects pickup(s) from positions|
 |[MoveTo](https://github.com/notruilin/DeceptionGame/wiki/Actions.MoveTo)|Moves to position or positions|
 |[DepositAt](https://github.com/notruilin/DeceptionGame/wiki/Actions.DepositAt)|Deposits a specified colored counter at the position, sets delay optionally|
 |[DepositIndexAt](https://github.com/notruilin/DeceptionGame/wiki/Actions.DepositIndexAt)|Deposits a specified indexed counter at the position, sets delay optionally|
