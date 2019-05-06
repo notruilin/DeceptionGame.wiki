@@ -73,6 +73,7 @@ GameParameters control the parameters of the game, includes the size of the boar
 |[carryLimit](https://github.com/notruilin/DeceptionGame/wiki/GameParameters.carryLimit)|The number of counters each shuttle can carry|
 |[anchorCount](https://github.com/notruilin/DeceptionGame/wiki/GameParameters.anchorCount)|The number of anchors|
 |[randomAnchor](https://github.com/notruilin/DeceptionGame/wiki/GameParameters.randomAnchor)|The positions of the anchors are random or default|
+|[timeLimitForAI](https://github.com/notruilin/DeceptionGame/wiki/GameParameters.timeLimitForAI)|The time limit for AI|
 
 ### Functions
 |     |     |
