@@ -11,7 +11,7 @@ Before each turn, you need to create an Actions class which includes all actions
 |[DepositAt](https://github.com/notruilin/DeceptionGame/wiki/Actions.DepositAt)|Deposits a specified colored counter at the position, sets delay optionally|
 |[DepositIndexAt](https://github.com/notruilin/DeceptionGame/wiki/Actions.DepositIndexAt)|Deposits a specified indexed counter at the position, sets delay optionally|
 |[GetDepositPos](https://github.com/notruilin/DeceptionGame/wiki/Actions.GetDepositPos)|Returns a list of positions that have been added deposit commands in this actions|
-|[TurnOverCounterInBagByIndex](https://github.com/notruilin/DeceptionGame/wiki/Actions.TurnOverCounterInBagByIndex)|Turns over the counter with the given index for the given seconds|
+|[TurnOverCounterInBagByIndex](https://github.com/notruilin/DeceptionGame/wiki/Actions.TurnOverCounterInBagByIndex)|Turns over the counter with the given index|
 |[CollectFromBoard](https://github.com/notruilin/DeceptionGame/wiki/Actions.CollectFromBoard)|Collects a counter from the board|
 |[GetPickupColor](https://github.com/notruilin/DeceptionGame/wiki/Actions.GetPickupColor)|Returns how many red, yellow and blue counters are carried according to the Actions|
 |[GetPickupColorBagPos](https://github.com/notruilin/DeceptionGame/wiki/Actions.GetPickupColorBagPos)|Returns the color of counter on each bag position|
