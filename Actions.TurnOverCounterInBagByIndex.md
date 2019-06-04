@@ -1,4 +1,4 @@
-public void TurnOverCounterInBagByIndex(int index, float delay);
+public void TurnOverCounterInBagByIndex(int index);
 
 ### Parameters
 |     |     |
